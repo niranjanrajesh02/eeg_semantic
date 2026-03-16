@@ -1,0 +1,17 @@
+[project]
+name = "eeg-semantic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "my-utils",
+]
+
+[tool.uv.workspace]
+members = [
+    "my_utils",
+]
+
+[tool.uv.sources]
+my-utils = { workspace = true, editable = true }

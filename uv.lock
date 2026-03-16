@@ -1,0 +1,25 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[manifest]
+members = [
+    "eeg-semantic",
+    "my-utils",
+]
+
+[[package]]
+name = "eeg-semantic"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "my-utils" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "my-utils", editable = "my_utils" }]
+
+[[package]]
+name = "my-utils"
+version = "0.1.0"
+source = { editable = "my_utils" }
